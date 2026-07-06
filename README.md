@@ -3,7 +3,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=9370DB&center=true&vCenter=true&width=500&lines=Mathematics+%26+Computing+Engineer;Backend+Developer;Go+%26+C%2B%2B+Specialist;Open+Source+Contributor" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=9370DB&center=true&vCenter=true&width=500&lines=Mathematics+%26+Computing+Engineer;Software+Developer;Go+%26+C%2B%2B+Specialist" alt="Typing SVG" />
 
 <br/>
 
