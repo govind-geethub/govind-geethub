@@ -55,10 +55,10 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 | Domain | Proficiency | Details |
 | :--- | :--- | :--- |
-| **Data Structures & Algorithms**  | Advanced | Complex graph theory, advanced dynamic programming, low-level optimization  |
-| **Relational Database Theory**  | Enterprise | RDBMS internals, transaction boundaries, strict isolation levels, index structures  |
-| **Probability & Statistics**  | Academic Core | Random variables & distributions, Maximum Likelihood Estimation, hypothesis testing  |
-| **Object-Oriented Programming** | Core | Dynamic Allocation, Operator Overloading, Templates, Polymorphism, Inheritance  |
+| **Data Structures & Algorithms** | Advanced | Complex graph theory, advanced dynamic programming, low-level optimization |
+| **Relational Database Theory** | Enterprise | RDBMS internals, transaction boundaries, strict isolation levels, index structures |
+| **Probability & Statistics** | Academic Core | Random variables & distributions, Maximum Likelihood Estimation, hypothesis testing |
+| **Object-Oriented Programming**| Core | Dynamic Allocation, Operator Overloading, Templates, Polymorphism, Inheritance |
 
 ---
 
