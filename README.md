@@ -43,7 +43,7 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,go,c,postgres,redis" /></a>
 </p>
 
-### Technologies & Tooling
+### Technologies & Tools
 <p align="left">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,postman,html,css" /></a>
 </p>
