@@ -139,16 +139,16 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 | :--- | :--- |
 | **CodeChef Starters 237** | Achieved Global Rank **435** |
 | **CodeChef Starters 221** | Achieved Global Rank **840** |
-| **LeetCode Competitive Arena** | Peak Rating **1612** (Samael_1407) |
+| **LeetCode Competitive Arena** | Peak Rating **1689** (Samael_1407) |
 | **CodeChef Competitive Arena** | Peak Rating **1501** (samael_1407) |
-| **Codeforces Competitive Arena** | Peak Rating **1162** (Samael_1407) |
+| **Codeforces Competitive Arena** | Peak Rating **1184** (Samael_1407) |
 
 </div>
 
 ---
 
 <!-- 8. Certifications Section -->
-## 📜 Academic Formations & Certifications
+## 📜 Academic Formations
 
 ### National Institute of Technology Durgapur
 [![Degree](https://img.shields.io/badge/NIT_Durgapur-B.Tech_CGPA_8.67-4B0082?style=for-the-badge)](https://nitdgp.ac.in/)
