@@ -139,9 +139,9 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 | :--- | :--- |
 | **CodeChef Starters 237** | Achieved Global Rank **435** |
 | **CodeChef Starters 221** | Achieved Global Rank **840** |
-| **LeetCode Competitive Arena** | Peak Rating **1689** (Samael_1407) |
-| **CodeChef Competitive Arena** | Peak Rating **1501** (samael_1407) |
-| **Codeforces Competitive Arena** | Peak Rating **1213** (Samael_1407) |
+| **LeetCode Competitive Arena** | Peak Rating **1689** |
+| **CodeChef Competitive Arena** | Peak Rating **1501** |
+| **Codeforces Competitive Arena** | Peak Rating **1213** |
 
 </div>
 
