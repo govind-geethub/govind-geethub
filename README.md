@@ -45,7 +45,7 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 ### Technologies & Tools
 <p align="left">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,postman,html,css" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,postman" /></a>
 </p>
 
 ---
@@ -141,7 +141,7 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 | **CodeChef Starters 221** | Achieved Global Rank **840** |
 | **LeetCode Competitive Arena** | Peak Rating **1689** (Samael_1407) |
 | **CodeChef Competitive Arena** | Peak Rating **1501** (samael_1407) |
-| **Codeforces Competitive Arena** | Peak Rating **1184** (Samael_1407) |
+| **Codeforces Competitive Arena** | Peak Rating **1213** (Samael_1407) |
 
 </div>
 
@@ -151,7 +151,7 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 ## 📜 Academic Formations
 
 ### National Institute of Technology Durgapur
-[![Degree](https://img.shields.io/badge/NIT_Durgapur-B.Tech_CGPA_8.67-4B0082?style=for-the-badge)](https://nitdgp.ac.in/)
+[![Degree](https://img.shields.io/badge/NIT_Durgapur-B.Tech_CGPA_8.45-4B0082?style=for-the-badge)](https://nitdgp.ac.in/)
 
 ### Secondary Institutions
 [![Class XII](https://img.shields.io/badge/AISSCE_XII-91.20%25-9370DB?style=flat-square)](https://github.com)
