@@ -139,7 +139,7 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 | :--- | :--- |
 | **CodeChef Starters 237** | Achieved Global Rank **435** |
 | **CodeChef Starters 221** | Achieved Global Rank **840** |
-| **LeetCode Competitive Arena** | Peak Rating **1689** |
+| **LeetCode Competitive Arena** | Peak Rating **1737** |
 | **CodeChef Competitive Arena** | Peak Rating **1501** (2 ⭐) |
 | **Codeforces Competitive Arena** | Peak Rating **1213** (Pupil) |
 
