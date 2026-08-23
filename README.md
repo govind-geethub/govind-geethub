@@ -164,8 +164,8 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Samael__1407-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com)
-[![CodeChef](https://img.shields.io/badge/CodeChef-samael__1407-5B4636?style=for-the-badge&logo=CodeChef&logoColor=white)](https://codechef.com)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Samael__1407-1F8ACB?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Samael__1407-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/Samael_1407/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-samael__1407-5B4636?style=for-the-badge&logo=CodeChef&logoColor=white)](https://www.codechef.com/users/samael_1407)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Samael__1407-1F8ACB?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/Samael_1407)
 
 </div>
