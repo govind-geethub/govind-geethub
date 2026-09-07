@@ -1,5 +1,4 @@
 <div align="center">
-<!-- 1. Animated Header Section -->
 
 <br/>
 
@@ -21,17 +20,14 @@
 <!-- 2. About Section -->
 ## 🔮 Executive Summary
 
-I am an aspiring **Software Engineer** and **Mathematics & Computing** undergraduate specializing in designing performant backend systems, type-safe database pipelines, and high-throughput concurrent architectures. Leveraging a deep foundation in analytical logic and algorithmic problem-solving, I engineer clean, scalable code that optimizes infrastructure efficiency and limits service latency.
+I am an aspiring **Software Engineer** and **Mathematics & Computing** undergraduate specializing in designing performant backend systems, type-safe database pipelines, and low-level storage engines. Leveraging a deep foundation in analytical logic, mathematical probability, and statistical modeling, I engineer clean, scalable code that optimizes infrastructure efficiency and limits service latency.
 
 *   **Software Development Engineering (SDE):** Proficient in building reliable RESTful endpoints, implementing robust middleware layers, and writing maintainable, production-ready backend code using Go and C++.
-
-*   **Systems & Architecture:** Skilled in thread-safe multi-threaded processing, concurrent workflows, deterministic database migrations, and structural memory layout management.
-
+*   **Systems & Architecture:** Skilled in low-level page-based storage, B+ Tree indexing, thread-safe memory management (LRU Buffer Pools), and concurrent workflows.
 *   **Algorithmic Mastery:** Strong core competency in advanced data structures, complex graph theory, dynamic programming, and quantitative problem-solving paradigms.
+*   **Mathematical Precision:** Strong foundation in probabilistic modeling, statistical estimation, and high-level algorithmic logic.
 
-*   Mathematical Precision: Strong foundation in probabilistic modeling, statistical estimation, and high-level algorithmic logic.
-
-> **Open To:** Software Engineer Intern, Software Developement Engineer and Software Engineer Roles
+> **Open To:** Software Engineer Intern, Software Development Engineer, and Software Engineer Roles
 
 ---
 
@@ -40,12 +36,12 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 ### Languages
 <p align="left">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,go,c,postgres,redis" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,go,c,postgres,redis,sql" /></a>
 </p>
 
 ### Technologies & Tools
 <p align="left">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,postman" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,postman,html,css" /></a>
 </p>
 
 ---
@@ -55,10 +51,10 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 | Domain | Proficiency | Details |
 | :--- | :--- | :--- |
-| **Data Structures & Algorithms** | Advanced | Complex graph theory, advanced dynamic programming, low-level optimization |
-| **Relational Database Theory** | Enterprise | RDBMS internals, transaction boundaries, strict isolation levels, index structures |
+| **Data Structures & Algorithms** | Advanced | Complex graph theory, advanced dynamic programming, B+ Trees, low-level optimization |
+| **Relational Database Theory** | Enterprise | RDBMS internals, page-based binary serialization, transaction boundaries, isolation levels, index structures |
 | **Probability & Statistics** | Academic Core | Random variables & distributions, Maximum Likelihood Estimation, hypothesis testing |
-| **Object-Oriented Programming**| Core | Dynamic Allocation, Operator Overloading, Templates, Polymorphism, Inheritance |
+| **Object-Oriented Programming** | Core | Dynamic Allocation, Operator Overloading, Templates, Polymorphism, Inheritance |
 
 ---
 
@@ -66,7 +62,28 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 ## 🚀 Production-Grade Deployments
 
 <details>
-<summary><b>🔹 RSS Feed Aggregator | Go, PostgreSQL, SQLC, Goose</b></summary>
+<summary><b>🔹 Custom Database Storage Engine | Go, Systems Engineering, Data Structures, Concurrency</b></summary>
+<br/>
+
+> Low-level, page-based database storage engine engineered in Go with dynamic index operations and concurrent memory management.
+
+### System Specifications
+| Property | Metric / Architecture |
+| :--- | :--- |
+| **Stack** | Go, Systems Engineering, Binary Serialization |
+| **Storage Structure** | 4KB Fixed Binary Pages & Little Endian Encoding |
+| **Indexing** | Dynamic B+ Tree ($O(\log N)$ point lookups, $O(K)$ leaf range scans) |
+| **Memory Buffer** | Thread-safe in-memory LRU Buffer Pool with write-back dirty page tracking |
+| **Repository** | [custom-database-engine](https://github.com/govind-geethub/custom-database-engine) |
+
+### Engineering Highlights
+*   **Storage & Serialization:** Engineered a low-level, page-based database storage engine in Go using 4KB fixed binary pages and custom Little Endian binary serialization.
+*   **B+ Tree Indexing:** Implemented dynamic B+ Tree index operations including $O(\log N)$ point lookups, cascading internal node splits, root promotions, and $O(K)$ leaf range scans via linked-list pointers.
+*   **LRU Buffer Management:** Designed a thread-safe, in-memory LRU Buffer Pool with write-back dirty-page tracking, significantly reducing disk I/O system call overhead.
+</details>
+
+<details>
+<summary><b>🔹 RSS Feed Aggregator | Go, PostgreSQL, SQLC, Goose, REST API</b></summary>
 <br/>
 
 > High-throughput concurrent system engineered to scrap cross-platform syndicated content safely and reliably.
@@ -76,19 +93,18 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 | :--- | :--- |
 | **Stack** | Go, PostgreSQL, SQLC, Goose, REST API |
 | **Concurrency** | Goroutines & Thread-Safe Channels |
-| **Schema Ops** | Deterministic Database Migrations |
+| **Schema Ops** | Deterministic Database Migrations via Goose |
 | **Type Safety** | 100% Compile-Time Verification via SQLC |
 | **Repository** | [go-rss-aggregator](https://github.com/govind-geethub/go-rss-aggregator) |
 
 ### Engineering Highlights
-
-*   **Concurrent Scraper Engine:** Spearheaded a highly performant data-fetching system utilizing Go-routines and safe channel communications, eliminating data contention and drops.
-
-*   **Deterministic Schemas:** Managed continuous runtime integrations using Goose, ensuring atomic changes and maintaining zero downtime across schema updates.
+*   **Concurrent Scraper Engine:** Engineered a concurrent scraping engine in Go, leveraging goroutines and thread-safe channels to minimize data-fetching latency across 50+ concurrent feed subscriptions.
+*   **Type-Safe APIs:** Developed a secure REST API with API-key authentication and PostgreSQL integration, utilizing SQLC for type-safe, optimized database query generation.
+*   **Deterministic Schemas:** Managed deterministic database schema evolutions and migrations using Goose, ensuring structural integrity and zero-downtime updates.
 </details>
 
 <details>
-<summary><b>🔹 URL Shortener | Go, Go-Fiber, Redis, Docker</b></summary>
+<summary><b>🔹 Low-Latency URL Shortener | Go, Go-Fiber, Redis, Docker, REST API</b></summary>
 <br/>
 
 > Sub-millisecond URL management service designed to enforce internal rate limits and handle heavy volumetric spikes.
@@ -103,10 +119,9 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 | **Repository** | [shorten-url-fiber-redis](https://github.com/govind-geethub/shorten-url-fiber-redis) |
 
 ### Engineering Highlights
-
-*   **In-Memory Optimization:** Integrated Redis as an aggressive high-speed cache, mitigating main data lookup costs to guarantee instant link responses.
-
-*   **Security Infrastructure:** Authored a thread-safe rate-limiting structural middleware layer within Go-Fiber to protect downstream networks from automated script attacks.
+*   **In-Memory Optimization:** Achieved sub-millisecond (<1ms) link redirection by implementing Redis as an in-memory cache to minimize primary database lookups.
+*   **Containerization & Memory Management:** Containerized the service with Docker for isolated, reproducible deployment environments, and optimized memory overhead via Redis TTL expiration and dynamic cache-key management.
+*   **Security Infrastructure:** Hardened backend security by developing custom rate-limiting middleware in Go-Fiber to mitigate endpoint abuse and DDoS vectors.
 </details>
 
 ---
@@ -115,18 +130,9 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 ## 💼 Corporate & Leadership Vectors
 
 ### Senior Coordinator
-**IEEE Student Branch** | *Jun 2026 — Present*
+**IEEE Student Branch, NIT Durgapur** | *Jun 2026 — Present*
 
-*   Architected large-scale logistics and operations for multiple multi-tier regional seminars and tech competitions.
-
-*   Successfully accelerated branch reach, securing a footfall of 1,000+ engineers across multiple academic institutions.
-
-### Graphic Designer
-**IEEE Student Branch** | *Jan 2025 — Apr 2026*
-
-*   Established standardized visual brand guides across corporate social platforms including LinkedIn, Instagram, and Facebook.
-
-*   Generated digital components and documentation matrices for multiple elite tech symposia.
+*   Organized multiple technical seminars and inter-college hackathons, managing end-to-end logistics and driving a cumulative footfall of 1,000+ student participants.
 
 ---
 
@@ -137,11 +143,10 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 | Recognition | Details |
 | :--- | :--- |
-| **CodeChef Starters 237** | Achieved Global Rank **435** |
-| **CodeChef Starters 221** | Achieved Global Rank **840** |
-| **LeetCode Competitive Arena** | Peak Rating **1737** |
-| **CodeChef Competitive Arena** | Peak Rating **1501** (2 ⭐) |
-| **Codeforces Competitive Arena** | Peak Rating **1213** (Pupil) |
+| **Flipkart GRID 8.0** | Semi-Finalist, national-level engineering & software challenge |
+| **LeetCode Competitive Arena** | Peak Rating **1737** (Top 12% Globally) \| Solved 400+ problems |
+| **CodeChef Competitive Arena** | Peak Rating **1501** (2-Star) \| World Rank 435 (Starters 237), World Rank 840 (Starters 221) |
+| **Codeforces Competitive Arena** | Peak Rating **1218** (Pupil) |
 
 </div>
 
@@ -152,10 +157,6 @@ I am an aspiring **Software Engineer** and **Mathematics & Computing** undergrad
 
 ### National Institute of Technology Durgapur
 [![Degree](https://img.shields.io/badge/NIT_Durgapur-B.Tech_CGPA_8.45-4B0082?style=for-the-badge)](https://nitdgp.ac.in/)
-
-### Secondary Institutions
-[![Class XII](https://img.shields.io/badge/AISSCE_XII-91.20%25-9370DB?style=flat-square)](https://github.com)
-[![Class X](https://img.shields.io/badge/AISSE_X-93.33%25-indigo?style=flat-square)](https://github.com)
 
 ---
 
